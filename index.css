@@ -63,4 +63,31 @@ body {
     padding: 15px;
 
 }
+
+label {
+    display: inline-block;
+}
+
+.contactme-card {
+    padding: 20px;
+
+}
+
+.footer h1 {
+    font-size: 15px;
+    z-index: 1;
+    position: relative;
+
+}
+
+.footer {
+    color: white;
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(#1E40AF);
+    position: relative;
+    overflow: hidden;
+}
+
+
     
